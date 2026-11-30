@@ -5,7 +5,7 @@ FROM node:24-alpine AS base
 LABEL maintainer="HMPPS Digital Studio <info@digital.justice.gov.uk>"
 
 RUN apk --update-cache upgrade --available \
-        && apk --no-cache add tzdata \
+        && apk --no-cache add tzdata tini \
         && rm -rf /var/cache/apk/*
 
 ENV TZ=Europe/London
@@ -79,9 +79,13 @@ EXPOSE 3000
 ENV NODE_ENV='production'
 USER 2000
 
-# Run node directly as PID 1 (no npm, shell or bunyan pipe) so it receives
-# SIGTERM from Kubernetes and the shutdown handler in server/utils/telemetry.ts
-# can flush telemetry before exiting. Logs are emitted as raw bunyan JSON;
-# pipe them through `bunyan` locally to pretty-print. NODE_OPTIONS is read
-# from the environment by node itself.
+# tini runs as PID 1 and forwards signals to node, which runs directly (no npm,
+# shell or bunyan pipe in between). Node as PID 1 would ignore SIGTERM/SIGINT
+# whenever no handler is registered (e.g. locally or under docker-compose, where
+# APPLICATIONINSIGHTS_CONNECTION_STRING is unset), so `docker stop` would hang
+# until SIGKILL. Under tini, node exits on SIGTERM by default, and when telemetry
+# is enabled the handler in server/utils/telemetry.ts flushes before exiting.
+# Logs are emitted as raw bunyan JSON; pipe them through `bunyan` locally to
+# pretty-print. NODE_OPTIONS is read from the environment by node itself.
+ENTRYPOINT [ "/sbin/tini", "--" ]
 CMD [ "node", "dist/server.js" ]
