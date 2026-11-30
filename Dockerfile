@@ -5,7 +5,7 @@ FROM node:24-alpine AS base
 LABEL maintainer="HMPPS Digital Studio <info@digital.justice.gov.uk>"
 
 RUN apk --update-cache upgrade --available \
-        && apk --no-cache add tzdata \
+        && apk --no-cache add tzdata tini \
         && rm -rf /var/cache/apk/*
 
 ENV TZ=Europe/London
@@ -55,6 +55,15 @@ RUN npm prune --no-audit --omit=dev
 # Stage: copy production assets and dependencies
 FROM base
 
+# Package managers (npm, npx, corepack, yarn) are only needed at build time.
+# The copies bundled in the node base image carry their own dependency tree
+# (undici, brace-expansion, http-cache-semantics, etc.) that package.json
+# overrides cannot reach, and which Snyk's image scan reports as
+# vulnerabilities. Remove them from the runtime image entirely.
+RUN rm -rf /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack \
+        /usr/local/bin/npm /usr/local/bin/npx /usr/local/bin/corepack \
+        /usr/local/bin/yarn /usr/local/bin/yarnpkg /opt/yarn-*
+
 COPY --from=build --chown=appuser:appgroup \
         /app/package.json \
         /app/package-lock.json \
@@ -70,4 +79,13 @@ EXPOSE 3000
 ENV NODE_ENV='production'
 USER 2000
 
-CMD [ "npm", "start" ]
+# tini runs as PID 1 and forwards signals to node, which runs directly (no npm,
+# shell or bunyan pipe in between). Node as PID 1 would ignore SIGTERM/SIGINT
+# whenever no handler is registered (e.g. locally or under docker-compose, where
+# APPLICATIONINSIGHTS_CONNECTION_STRING is unset), so `docker stop` would hang
+# until SIGKILL. Under tini, node exits on SIGTERM by default, and when telemetry
+# is enabled the handler in server/utils/telemetry.ts flushes before exiting.
+# Logs are emitted as raw bunyan JSON; pipe them through `bunyan` locally to
+# pretty-print. NODE_OPTIONS is read from the environment by node itself.
+ENTRYPOINT [ "/sbin/tini", "--" ]
+CMD [ "node", "dist/server.js" ]
