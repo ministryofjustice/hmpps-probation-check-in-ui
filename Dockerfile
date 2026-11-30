@@ -79,5 +79,9 @@ EXPOSE 3000
 ENV NODE_ENV='production'
 USER 2000
 
-# Equivalent of `npm start` without needing npm in the image
-CMD [ "sh", "-c", "node $NODE_OPTIONS dist/server.js | ./node_modules/.bin/bunyan -o short" ]
+# Run node directly as PID 1 (no npm, shell or bunyan pipe) so it receives
+# SIGTERM from Kubernetes and the shutdown handler in server/utils/telemetry.ts
+# can flush telemetry before exiting. Logs are emitted as raw bunyan JSON;
+# pipe them through `bunyan` locally to pretty-print. NODE_OPTIONS is read
+# from the environment by node itself.
+CMD [ "node", "dist/server.js" ]
