@@ -55,6 +55,15 @@ RUN npm prune --no-audit --omit=dev
 # Stage: copy production assets and dependencies
 FROM base
 
+# Package managers (npm, npx, corepack, yarn) are only needed at build time.
+# The copies bundled in the node base image carry their own dependency tree
+# (undici, brace-expansion, http-cache-semantics, etc.) that package.json
+# overrides cannot reach, and which Snyk's image scan reports as
+# vulnerabilities. Remove them from the runtime image entirely.
+RUN rm -rf /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack \
+        /usr/local/bin/npm /usr/local/bin/npx /usr/local/bin/corepack \
+        /usr/local/bin/yarn /usr/local/bin/yarnpkg /opt/yarn-*
+
 COPY --from=build --chown=appuser:appgroup \
         /app/package.json \
         /app/package-lock.json \
@@ -70,4 +79,5 @@ EXPOSE 3000
 ENV NODE_ENV='production'
 USER 2000
 
-CMD [ "npm", "start" ]
+# Equivalent of `npm start` without needing npm in the image
+CMD [ "sh", "-c", "node $NODE_OPTIONS dist/server.js | ./node_modules/.bin/bunyan -o short" ]
