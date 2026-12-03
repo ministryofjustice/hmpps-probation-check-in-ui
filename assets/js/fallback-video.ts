@@ -25,6 +25,7 @@ function showPartial(id: string) {
       const shouldShow = partialId === id
       el.hidden = !shouldShow
       el.ariaHidden = String(!shouldShow)
+      if (shouldShow && el.dataset.pageTitle) document.title = el.dataset.pageTitle
     }
   })
 }

@@ -3,6 +3,15 @@
 {% extends "../../../partials/layout.njk" %}
 
 {% set pageTitle = t('submission.liveness.view.title') %}
+{% if autoVerifyResult == 'MATCH' and isLive != false %}
+  {% set pageTitle = t('submission.liveness.outcome.titles.match') %}
+{% elif autoVerifyResult == 'MATCH' and isLive == false %}
+  {% set pageTitle = t('submission.liveness.outcome.titles.not-live-match') %}
+{% elif autoVerifyResult == 'NO_MATCH' and isLive == false %}
+  {% set pageTitle = t('submission.liveness.outcome.titles.not-live-no-match') %}
+{% elif autoVerifyResult == 'NO_MATCH' %}
+  {% set pageTitle = t('submission.liveness.outcome.titles.live-no-match') %}
+{% endif %}
 {% set showPane = true %}
 
 {% block beforeContent %}

@@ -1,7 +1,7 @@
 {% from "govuk/components/back-link/macro.njk" import govukBackLink %}
 {% extends "../../../partials/layout.njk" %}
 
-{% set pageTitle = t('submission.liveness.outcome.title') %}
+{% set pageTitle = t('submission.liveness.outcome.titles.' + outcomeType) %}
 
 {% block beforeContent %}
   {{

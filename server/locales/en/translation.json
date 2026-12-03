@@ -3,11 +3,14 @@
     "and": "and",
     "serviceName": "Check in with your probation officer",
     "serviceNamePractitioner": "Manage probation check ins",
+    "serviceInformation": "Service information",
+    "feedbackBanner": "Feedback banner",
     "languageToggle": {
       "label": "Change the language"
     },
     "pageTitle": {
-      "errorPrefix": "Error - "
+      "errorPrefix": "Error - ",
+      "serviceName": "Check in with your probation officer"
     },
     "phaseBanner": {
       "tag": "Private Beta",
@@ -81,7 +84,7 @@
       "help": {
         "heading": "If you need help",
         "intro": "If you have difficulty using this service, or you do not have access to everything you need, you should contact your probation officer and let them know.",
-        "guidance": "You can <a href=\"/guidance?submissionId={{submissionId}}\" class=\"govuk-link\">learn more about online check ins in our guidance</a>."
+        "guidance": "<a href=\"/guidance?submissionId={{submissionId}}\" class=\"govuk-link\" target=\"_blank\" rel=\"noopener noreferrer\">Learn more about online check ins and how they work in our guidance (opens in new tab).</a>"
       },
       "start": "Start now"
     },
@@ -111,6 +114,7 @@
     },
     "noMatchFound": {
       "title": "No match found",
+      "heading": "No match found",
       "intro": "We were unable to verify your identity on our system. Check your information for any errors and try again.",
       "table": {
         "caption": "Details that were used to verify your identity",
@@ -431,6 +435,7 @@
       },
       "inform": {
         "title": "Confirm your identity",
+        "heading": "Confirm your identity",
         "intro": "Next you need to verify your identity by moving your face into a frame on your screen using your camera. Follow the instructions to move your face closer, keeping it in the frame.",
         "comparison": "We’ll compare an image from this with the photo your probation officer took when they signed you up. This will only be used to confirm your identity.",
         "permissions": "You’ll need to accept permissions to access your camera on your device.",
@@ -448,7 +453,22 @@
         "title": "Verify your identity"
       },
       "outcome": {
-        "title": "Verify your identity"
+        "title": "Verify your identity",
+        "titles": {
+          "match": "We have confirmed this is you",
+          "live-no-match": "We cannot confirm this is you",
+          "not-live-match": "We cannot confirm your identity",
+          "not-live-no-match": "There's been a problem with your identity check",
+          "timeout": "There's been a problem with your identity check",
+          "cancelled": "We could not complete your identity check",
+          "connection-timeout": "Check your internet connection",
+          "multiple-faces": "There's been a problem with your identity check",
+          "camera-framerate": "There's been a problem with your identity check",
+          "landscape": "Something went wrong with the system",
+          "error": "We cannot confirm this is you because an error occurred",
+          "camera-error": "Verify your identity"
+        },
+        "loadingTitle": "Checking this is you"
       },
       "view": {
         "title": "View your video",
@@ -692,7 +712,8 @@
       },
       "fallback": {
         "inform": {
-          "title": "Confirm your identity",
+          "title": "Complete video identity check",
+          "heading": "Confirm your identity",
           "intro": "Next, we need to record a 5-second video of you on this device. You do not need to speak in the video. Anything you say will not be recorded. You will be able to review the video before you continue.",
           "comparison": "We will save an image of you taken from the video to compare with the photo your probation officer took when they signed you up. This  will only be used to confirm your identity.",
           "permissions": "You'll need to accept permissions to record a video on your device.",
@@ -707,7 +728,8 @@
           "inset": "Remember this is a probation check in and should be treated the same as a face-to-face meeting. You should wear appropriate clothing."
         },
         "record": {
-          "title": "Record your video",
+          "title": "Video identity check",
+          "heading": "Record your video",
           "intro": "You do not need to do anything during the video. Anything you say will not be recorded.",
           "permissionsHeading": "You need to accept permissions on your device",
           "permissionsBody": "We are unable to access your camera to record a video. Check your browser settings and permissions. If you are having trouble using this service, contact your probation officer.",
@@ -902,7 +924,7 @@
       },
       "access": {
         "heading": "Access to your personal information",
-        "body": "You can find out if we hold any personal information about you by speaking to your probation officer. They will be able to give you some routine information, which doesn’t fall under a subject access request (SAR)",
+        "body": "You can find out if we hold any personal information about you by speaking to your probation officer. They will be able to give you some routine information, which doesn’t fall under a subject access request.",
         "sar": {
           "heading": "Subject access requests (SAR)",
           "body": "If you would like a copy of all the information we hold about you, your probation officer can email the team and ask to see it. This is called a Subject Access Request and means that you can see what information we hold about you. You can ask your probation officer and they’ll submit this on your behalf.",
@@ -1025,31 +1047,136 @@
       },
       "pages": {
         "about": {
-          "title": "About the Check in with your probation officer service"
+          "title": "About the Check in with your probation officer service",
+          "body1": "Check in with your probation officer is an online form you can fill in to let your probation officer know how you’re feeling and if you need support. You’ll answer a few questions and complete a quick identity check to make sure it’s you filling in the answers.",
+          "body2": "Your probation officer can sign you up to use this online service if you decide it’ll be helpful for you. Once you’re signed up, you’ll get a link when it’s time to check in. You’ll have 3 days from the date you get the link to complete your check in.",
+          "body3": "Your probation officer will be sent the answers in your check in, and a photo from your identity check to review. This helps them to make sure you are OK and being supported in the right way. It also gives you another way to update them without having to see them in person."
         },
         "beforeSignUp": {
-          "title": "Before your probation officer signs you up"
+          "title": "Before your probation officer signs you up",
+          "intro": "Before your probation officer signs you up to use online check ins, they should tell you how online check ins work.",
+          "whatYouNeedToKnow": {
+            "heading": "What you need to know",
+            "intro": "It’s helpful for you to understand:",
+            "items": {
+              "whatOnlineCheckInsAre": "what online check ins are",
+              "chooseNotToUse": "that you can choose not to use online check ins",
+              "stopAnytime": "you can stop using online check ins whenever you want",
+              "notBreached": "you will not be breached if you miss a check in or ask to stop using them"
+            }
+          }
         },
         "howWeUseYourInformation": {
-          "title": "How we use your information"
+          "title": "How we use your information",
+          "body1": "When your probation officer signs you up to use online check ins, they’ll take a photo of you. This will be used to help verify your identity each time you check in. We might also use this photo to put on your case file so your probation officer knows it’s you.",
+          "body2": "We’ll use the information you give us in your check ins to update your probation officer about how you’re doing and if you need support. The photo taken during your identity check is used to confirm it’s you completing the check in. All of your information is stored securely in our system.",
+          "privacyPreface": "You can",
+          "privacyLink": "check our privacy policy to learn more about how we use your data (opens in new tab).",
+          "sarHeading": "Subject access requests (SAR)",
+          "sarBody1": "If you would like a copy of the information we hold about you, your probation officer can email the team and ask to see it. This is called a subject access request. You can ask your probation officer and they’ll submit this on your behalf.",
+          "sarBody2": "You can also email the team at:",
+          "sarEmail": "data.access1@justice.gov.uk (opens in email app)",
+          "sarBody3": "to ask for a copy of the information."
         },
         "signingUp": {
-          "title": "Signing up to use online check ins"
+          "title": "Signing up to use online check ins",
+          "intro": "If you choose to use online check ins, you’ll be signed up by your probation officer. They may do this in your in-person appointment. To sign up, they will need to enter:",
+          "items": {
+            "nameAndDateOfBirth": "your name and date of birth",
+            "contactDetails": "your phone number or email address",
+            "photograph": "a photograph of your face",
+            "startDate": "the date you will start using online check ins",
+            "frequency": "how often you will use online check ins"
+          },
+          "confirmation": "Once you’ve been signed up, you’ll get a confirmation text or email, whichever you choose. This will tell you when you’ll get a link to complete your first check in online.",
+          "photoHeading": "How we use your photo",
+          "photoBody1": "We take a photo of you during sign up to match with an identity check during your check in. This is to make sure it’s you completing a check in, just like some banking apps ask for a photo or video to check you’re the right person. Your probation officer may take this photo at sign up or ask you to take it and send it to them.",
+          "photoBody2": "We might also use this photo on your case file so your probation officer knows it’s you."
         },
         "usingOnlineCheckIns": {
-          "title": "Using online check ins"
+          "title": "Using online check ins",
+          "gettingLinkHeading": "Getting the link to your online check ins",
+          "gettingLinkBody1": "When your probation officer signs you up to use online check ins, they will set a date for your first check in and decide how often you’ll use online check ins. They might decide you will check in regularly, like every 2 or 4 weeks, or just send a check in when it might benefit you.",
+          "gettingLinkBody2": "On the date you’re due to check in, you’ll get a message either by text or email, whichever one you chose. This will have a link to check in, and you’ll have 3 days to complete it. Each time you’re due to check in, you’ll get a new link.",
+          "whatYoullBeAskedHeading": "What you’ll be asked to do",
+          "whatYoullBeAskedIntro": "During your check in you’ll be asked:",
+          "whatYoullBeAskedItems": {
+            "nameAndDateOfBirth": "your name and date of birth",
+            "questions": "up to 5 questions about how you are and if you need support with anything",
+            "identity": "to verify your identity"
+          },
+          "appointmentAdvice": "You should treat your online check in like any other probation appointment and make sure you’re fully and appropriately dressed.",
+          "outsideUk": "You will not be able to check in if you are outside of the UK.",
+          "identityHeading": "How we verify your identity",
+          "identityBody1": "An image of you verifying your identity will be compared to the photo of you taken when you signed up. This is to confirm it is you completing the check in. You’ll also be asked to move your face so we can tell the person in the frame is real.",
+          "identityBody2": "You’ll need to accept permissions to access your camera on your device.",
+          "cannotConfirmHeading": "If we cannot confirm your identity",
+          "cannotConfirmBody1": "If you fail the identity check, you can try again. There is also a different way to verify your identity that you’ll be given the option to try if this still doesn’t work.",
+          "cannotConfirmBody2": "If we still cannot confirm your identity, you can still choose to continue and submit your check in anyway. A failed identity check can be caused by lots of things, such as if:",
+          "cannotConfirmItems": {
+            "appearance": "you’ve changed how you look",
+            "lighting": "you are not in a well lit area",
+            "movement": "you’ve not moved quickly enough in front of the camera"
+          },
+          "cannotConfirmBody3": "Your probation officer will compare your identity check to your photo when they review your check in. If they have any questions, they will contact you."
         },
         "questionsWeAsk": {
-          "title": "Questions we ask in your online check in"
+          "title": "Questions we ask in your online check in",
+          "intro": "During your online check in, you’ll be asked some questions. There are 2 questions that everyone is asked at every check in:",
+          "standardQuestions": {
+            "feeling": "How have you been feeling since we last spoke?",
+            "support": "Is there anything you need support with or want to let us know about?"
+          },
+          "body1": "Your probation officer can then add up to 3 extra questions to ask you. These questions will be about you, your life and anything you’ve been talking with your probation officer about.",
+          "body2": "This means they’ll be able to help you with things that are more personal to you, and ask about things specific to you and your needs."
         },
         "confirmingCheckedIn": {
-          "title": "Confirming you’ve checked in and what happens next"
+          "title": "Confirming you’ve checked in and what happens next",
+          "body1": "Once you’ve submitted your check in, you’ll get a confirmation text or email. Your probation officer will review it and get in touch if needed.",
+          "supportHeading": "If you have asked for support",
+          "supportBody": "If you have asked for support with something in your check in, your probation officer may get in touch with you to see what they can do to help."
         },
         "struggling": {
-          "title": "What to do if you’re struggling or something goes wrong"
+          "title": "What to do if you’re struggling or something goes wrong",
+          "intro": "Contact your probation officer or speak to them in your face to face appointment if you have any issues with online check ins. This could include:",
+          "issues": {
+            "system": "the system is not working",
+            "difficult": "you’re finding it difficult to use",
+            "contactDetails": "you’ve changed your contact details",
+            "phoneOrLink": "you’ve lost your phone or have an issue accessing the link",
+            "forgot": "you forget to check in",
+            "faceToFace": "you want to go back to face to face only"
+          },
+          "noBreach": "Any issues you have with online check ins will not result in a breach of your conditions.",
+          "technologyHeading": "If you are struggling to use technology",
+          "technologyBody1": "If you need help using online check ins, you can go to the reception at your probation office and ask to speak to an Engaging People on Probation (EPOP) representative. They may be able to help you with using technology.",
+          "technologyBody2": "You can also ask your probation officer if there are other ways you can get help with using technology.",
+          "missedCheckInHeading": "If you miss a check in",
+          "missedCheckInBody1": "If you miss a check in for any reason, your probation officer may stop your check ins and contact you to find out why you’ve not been able to complete a check in.",
+          "missedCheckInBody2": "If you’re having difficulty using online check ins, you should let your probation officer know as soon as possible so they can stop check ins.",
+          "changesHeading": "What happens if something in online check ins changes",
+          "changesBody1": "We ask for feedback from people on probation and probation officers about how online check ins work for them. We use this to improve the service. This means sometimes we change parts of online check ins to make them better for people using them.",
+          "changesBody2": "If something in online check ins changes and it means you struggle to use the system, speak to your probation officer. They can explain the change and may be able to help if you’re struggling."
         },
         "givingFeedback": {
-          "title": "Giving feedback about online check ins"
+          "title": "Giving feedback about online check ins",
+          "surveyHeading": "Filling in the feedback survey",
+          "surveyPreface": "We have a",
+          "surveyLink": "feedback form for people using online check ins (opens in new tab)",
+          "surveyExplanation": "This is to understand your experience of using online check ins.",
+          "availabilityIntro": "You will be able to fill this in:",
+          "availabilityItems": {
+            "duringCheckIn": "when completing your check in",
+            "link": "using a link in the text or email you get when you’ve checked in"
+          },
+          "faceToFace": "You can also fill in this feedback form with your probation officer in face to face appointments.",
+          "stopHeading": "If you stop using online check ins",
+          "stopBody": "If you stop using online check ins, you’ll get a link to complete a survey in the text or email you get when check ins stop. This helps us to improve online check ins.",
+          "otherWaysHeading": "Other ways we might ask you for feedback",
+          "otherWaysBody1": "There may be other ways we ask you to give feedback about online check ins or other services for people on probation. For example, a staff member might contact you to talk about your experience. This will be someone who is responsible for collecting feedback to help us make online probation systems better. Taking part in research is always optional and you can decide if you want to get involved.",
+          "otherWaysBody2": "Giving feedback about online check ins and taking part in research will not affect your probation.",
+          "whatWeDoHeading": "What we do with your feedback",
+          "whatWeDoBody": "If something in online check ins is not working or online check ins go down, your feedback will enable us to fix these issues as soon as possible. Your feedback will also help us to improve the design and the way it works."
         }
       }
     },
@@ -1328,6 +1455,7 @@
     },
     "storyboard": {
       "title": "Check in with your probation officer",
+      "pageTitle": "Check in with your probation officer",
       "heading": "How online check ins work",
       "intro": "We have an online tool that allows you to check in with your probation officer online alongside your face to face appointments.",
       "step1": {
