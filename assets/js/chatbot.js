@@ -24,7 +24,7 @@ const CONTENT = {
       'By continuing, you agree to our [privacy notice (opens in new tab)](#privacy).',
     ].join('\n\n'),
     strings: {
-      launcher: 'Ask chatbot for help',
+      launcher: 'Ask AI assistant for help',
       panelTitle: 'AI assistant',
       panelSubtitle: 'AI Chatbot assistant',
       close: 'Close chat',
@@ -48,7 +48,7 @@ const CONTENT = {
       "Drwy barhau, rydych chi'n cytuno i'n [hysbysiad preifatrwydd (mae'n agor mewn tab newydd)](#privacy).",
     ].join('\n\n'),
     strings: {
-      launcher: "Gofyn i'r chatbot am help",
+      launcher: "Gofyn i'r cynorthwyydd AI am help",
       panelTitle: 'Cynorthwyydd AI',
       panelSubtitle: 'Cynorthwyydd chatbot AI',
       close: "Cau'r sgwrs",
