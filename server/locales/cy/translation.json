@@ -3,11 +3,14 @@
     "and": "a",
     "serviceName": "Cyfarfod diweddaru gyda’ch swyddog prawf",
     "serviceNamePractitioner": "",
+    "serviceInformation": "Gwybodaeth cyflwyno",
+    "feedbackBanner": "Baner adborth",
     "languageToggle": {
       "label": "Newid iaith"
     },
     "pageTitle": {
-      "errorPrefix": "Gwall - "
+      "errorPrefix": "Gwall - ",
+      "serviceName": "Cysylltwch â'ch swyddog prawf"
     },
     "phaseBanner": {
       "tag": "Beta Preifat",
@@ -26,7 +29,7 @@
       "continue": "Parhau",
       "back": "Yn ôl",
       "submit": "",
-      "tryAgain": "Rhoi cynnig arall arni",
+      "tryAgain": "Rhowch gynnig arall arni",
       "cancel": "",
       "saveAndContinue": ""
     },
@@ -39,8 +42,8 @@
     },
     "pagination": {
       "ariaLabel": "",
-      "previous": "",
-      "next": "",
+      "previous": "Blaenorol",
+      "next": "Nesaf",
       "pageHidden": ""
     },
     "dateInput": {
@@ -81,7 +84,7 @@
       "help": {
         "heading": "Os oes angen help arnoch",
         "intro": "Os ydych yn cael anhawster defnyddio'r gwasanaeth hwn, neu os nad oes gennych fynediad i bopeth sydd ei angen arnoch, dylech gysylltu â'ch swyddog prawf a rhoi gwybod iddynt.",
-        "guidance": "Gallwch <a href=\"/guidance?submissionId={{submissionId}}\" class=\"govuk-link\">ddysgu mwy am gofrestriadau ar-lein yn ein canllawiau</a>."
+        "guidance": "<a href=\"/guidance?submissionId={{submissionId}}\" class=\"govuk-link\" target=\"_blank\" rel=\"noopener noreferrer\">Dysgwch fwy am wiriadau ar-lein a sut maen nhw'n gweithio yn ein canllawiau (yn agor mewn tab newydd).</a>"
       },
       "start": "Dechrau nawr"
     },
@@ -102,15 +105,16 @@
       }
     },
     "verificationUnavailable": {
-      "title": "We could not check your details because there was a technical problem",
-      "intro": "We were unable to check your details to access your check in. You can try again now or come back later.",
+      "title": "Nid oeddem yn gallu gwirio eich manylion oherwydd bod problem dechnegol",
+      "intro": "Nid oeddem yn gallu gwirio eich manylion i gael mynediad i'ch proses gysylltu. Gallwch roi cynnig arall arni nawr neu ddod yn ôl yn nes ymlaen.",
       "help": {
-        "heading": "Need help?",
-        "intro": "If you try again and still cannot access your check in, you should contact your probation officer."
+        "heading": "Angen help?",
+        "intro": "Os ydych chi'n rhoi cynnig arall arni ac yn dal i fethu â chael mynediad i'ch proses gysylltu, dylech gysylltu â'ch swyddog prawf."
       }
     },
     "noMatchFound": {
-      "title": "Ni chanfuwyd unrhyw beth sy’n cyd-fynd",
+      "title": "Ni chanfuwyd unrhyw ganlyniadau sy'n cyd-fynd",
+      "heading": "Ni chanfuwyd unrhyw beth sy’n cyd-fynd",
       "intro": "Nid oedd modd i ni ddilysu pwy ydych chi. Gwiriwch eich gwybodaeth am wallau a rhowch gynnig arall arni.",
       "table": {
         "caption": "",
@@ -125,7 +129,7 @@
       }
     },
     "notFound": {
-      "title": "Ni chanfuwyd y dudalen",
+      "title": "Tudalen heb ei ganfod",
       "heading": "Ni chanfuwyd y dudalen",
       "checkAddressTyped": "Os ydych chi wedi teipio’r cyfeiriad gwe, gwiriwch ei fod yn gywir.",
       "checkAddressPasted": "Os ydych chi wedi gludo’r cyfeiriad gwe, gwiriwch eich bod wedi copïo'r cyfeiriad cyfan.",
@@ -133,20 +137,20 @@
       "contactOfficer": ""
     },
     "expired": {
-      "title": "Mae dolen eich cyfarfod diweddaru wedi dod i ben",
+      "title": "Mae eich dolen cadw mewn cysylltiad wedi dod i ben",
       "intro": "Cysylltwch â'ch swyddog prawf i ofyn am ddolen newydd."
     },
     "cancelled": {
-      "title": "",
-      "intro": ""
+      "title": "Mae eich apwyntiad cadw mewn cysylltiad wedi'i ganslo gan eich swyddog prawf",
+      "intro": "Cysylltwch â'ch swyddog prawf am help neu os oes gennych unrhyw gwestiynau."
     },
     "timeout": {
-      "title": "Mae eich cyfarfod diweddaru wedi cael ei ailosod",
+      "title": "Mae eich apwyntiad cadw mewn cysylltiad wedi'i ailosod",
       "intro": "Er eich diogelwch chi, mae eich atebion wedi cael eu dileu.",
       "restart": "Ailgychwyn y cyfarfod diweddaru"
     },
     "confirmation": {
-      "title": "Wedi cwblhau’r cyfarfod diweddaru",
+      "title": "Apwyntiad cadw mewn cysylltiad wedi'i gwblhau",
       "panel": "Wedi cwblhau’r cyfarfod diweddaru",
       "sent": "Rydym wedi anfon neges gadarnhau atoch.",
       "whatNext": {
@@ -158,6 +162,25 @@
         "heading": "Dweud eich dweud am gyfarfodydd diweddaru ar-lein",
         "intro": "Helpwch ni i wella cyfarfodydd diweddaru ar-lein drwy ateb ychydig o gwestiynau am eich profiad. ",
         "button": "Rhoi adborth"
+      },
+      "accounts": {
+        "heading": "Helpwch ni i siapio dyfodol y gwasanaeth prawf",
+        "intro": "Mae'r Gwasanaeth Prawf yn edrych ar ffyrdd i'ch cefnogi tra byddwch ar brawf. Rydyn ni'n ceisio gwneud hyn trwy greu gwefan i'ch helpu chi i:",
+        "list": {
+          "1": "weld eich apwyntiadau sydd ar ddod",
+          "2": "deall beth ddylech chi ei wneud ac na ddylech ei wneud tra ar brawf",
+          "3": "gwirio eich cynnydd tra byddwch ar brawf"
+        },
+        "question": "A fyddech chi'n dod o hyd i wefan sy'n gadael i chi wirio'r wybodaeth hon yn ddefnyddiol?  (dewisol)",
+        "button": "Cyflwyno",
+        "registeredTitle": "Mae eich ateb wedi’i gadw",
+        "registered": "Efallai y byddwn yn cysylltu â chi yn y dyfodol i ddeall mwy ynghylch a fyddech chi'n defnyddio gwefan fel hon. Os nad ydych am i ni gysylltu â chi, siaradwch â'ch swyddog prawf.",
+        "options": {
+          "yes": "Byddwn, byddai'n ddefnyddiol",
+          "no": "Na fyddwn, ni fyddwn yn ei chael yn ddefnyddiol",
+          "notSure": "Dwi ddim yn siŵr a fyddai'n ddefnyddiol"
+        },
+        "inset": "Os byddwch chi'n ateb y cwestiwn hwn, byddwn yn casglu gwybodaeth amdanoch chi.  Byddwn yn defnyddio hyn i ddeall a allai gwefan newydd fod yn ddefnyddiol i bobl yn eich ardal chi.  Efallai y byddwn yn cysylltu â chi yn y dyfodol i ddeall mwy ynghylch a fyddech chi'n defnyddio gwefan fel hon."
       }
     },
     "questions": {
@@ -183,7 +206,7 @@
         }
       },
       "assistance": {
-        "title": "Oes angen cymorth arnoch chi neu ydych chi eisiau rhoi gwybod i ni am unrhyw beth?",
+        "title": "A oes unrhyw beth sydd angen cymorth arnoch neu eisiau rhoi gwybod i ni amdano?",
         "legend": "Oes angen cymorth arnoch chi neu ydych chi eisiau rhoi gwybod i ni am unrhyw beth?",
         "hint": "Gallai hyn fod yn unrhyw beth rydych chi’n poeni amdano, yn cael trafferth ag ef neu ddim ond eisiau rhoi gwybod i ni.",
         "options": {
@@ -230,7 +253,7 @@
       }
     },
     "checkAnswers": {
-      "title": "Gwiriwch eich atebion cyn cwblhau eich cyfarfod diweddaru",
+      "title": "Gwiriwch eich atebion cyn i chi gwblhau eich apwyntiad cadw mewn cysylltiad",
       "aboutYou": "Amdanoch chi",
       "video": "Fideo",
       "identityCheck": "",
@@ -281,10 +304,10 @@
         "noMatch": "Ni allwn gadarnhau mai chi sydd yno"
       },
       "identityResult": {
-        "match": "Rydym wedi cadarnhau mai chi sydd yno",
-        "noMatch": "Ni allwn gadarnhau mai chi sydd yno",
-        "notLiveMatch": "",
-        "notLiveNoMatch": ""
+        "match": "Rydym wedi cadarnhau mai chi yw hwn",
+        "noMatch": "Ni allwn gadarnhau mai chi yw hwn",
+        "notLiveMatch": "Ni allwn gadarnhau eich hunaniaeth",
+        "notLiveNoMatch": "Bu problem gyda'ch gwiriad hunaniaeth"
       },
       "complete": {
         "legend": "Cwblhau eich cyfarfod diweddaru",
@@ -411,8 +434,9 @@
         "start": "Dechrau nawr"
       },
       "inform": {
-        "title": "Cadarnhau pwy ydych chi",
-        "intro": "Nesaf, mae angen i chi ddilysu pwy ydych chi drwy symud eich wyneb i ffrâm ar eich sgrin gan ddefnyddio eich camera. Dilynwch y cyfarwyddiadau i symud eich wyneb yn agosach, gan ei gadw yn y ffrâm.",
+        "title": "Cadarnhau eich hunaniaeth",
+        "heading": "Cadarnhau pwy ydych chi",
+        "intro": "Nesaf mae angen i chi wirio eich hunaniaeth trwy symud eich wyneb i ffrâm ar eich sgrin gan ddefnyddio'ch camera.  Dilynwch y cyfarwyddiadau i symud eich wyneb yn agosach, gan ei gadw yn y ffrâm.",
         "comparison": "Byddwn yn cymharu’r llun a ddefnyddiwyd i ddilysu pwy ydych chi â'r llun a dynnodd eich swyddog prawf pan wnaeth eich cofrestru. Dim ond i gadarnhau pwy ydych chi y bydd hwn yn cael ei ddefnyddio.",
         "permissions": "Bydd angen i chi dderbyn hawliau i gael mynediad at gamera eich dyfais.",
         "rulesHeading": "Cyn i chi ddilysu pwy ydych chi",
@@ -426,10 +450,25 @@
         "inset": "Cofiwch mai cyfarfod diweddaru prawf yw hwn a dylid ei drin yr un fath â chyfarfod wyneb yn wyneb. Dylech wisgo dillad addas. "
       },
       "record": {
-        "title": "Dilysu pwy ydych chi"
+        "title": "Gwirio eich hunaniaeth"
       },
       "outcome": {
-        "title": "Dilysu pwy ydych chi"
+        "title": "Dilysu pwy ydych chi",
+        "titles": {
+          "match": "Rydym wedi cadarnhau mai chi yw hwn",
+          "live-no-match": "Ni allwn gadarnhau mai chi yw hwn",
+          "not-live-match": "Ni allwn gadarnhau eich hunaniaeth",
+          "not-live-no-match": "Bu problem gyda'ch gwiriad hunaniaeth",
+          "timeout": "Bu problem gyda'ch gwiriad hunaniaeth",
+          "cancelled": "Ni allwn gwblhau eich gwiriad hunaniaeth",
+          "connection-timeout": "Gwiriwch eich cysylltiad â'r rhyngrwyd",
+          "multiple-faces": "Bu problem gyda'ch gwiriad hunaniaeth",
+          "camera-framerate": "Bu problem gyda'ch gwiriad hunaniaeth",
+          "landscape": "Aeth rhywbeth o'i le gyda'r system",
+          "error": "Ni allwn gadarnhau mai chi sydd yno oherwydd digwyddodd gwall",
+          "camera-error": "Dilysu pwy ydych chi"
+        },
+        "loadingTitle": "Gwirio mai chi yw hwn"
       },
       "view": {
         "title": "Gwiriwch eich fideo",
@@ -581,8 +620,8 @@
           "recordInstead": "Recordio fideo yn lle hynny"
         },
         "landscape": {
-          "heading": "Mae problem gyda’ch gwiriad adnabod ",
-          "intro": "Y rheswm am hyn yw bod eich dyfais yn y gosodiad tirlun pan fyddwn yn ceisio dilysu pwy ydych chi.",
+          "heading": "Aeth rhywbeth o'i le gyda'r system",
+          "intro": "Ni allwn gadarnhau mai chi yw hwn oherwydd bod rhywbeth wedi mynd o'i le gyda'r system.  Gallwch geisio gwirio eich hunaniaeth eto neu ddefnyddio'r gwiriad hunaniaeth drwy fideo yn lle hynny.",
           "advice": "Gallech newid gosodiad eich dyfais i bortread a cheisio dilysu pwy ydych chi eto.",
           "rulesHeading": "Os ydych am roi cynnig arall ar ddilysu pwy ydych chi",
           "rulesIntro": "Gwnewch yn siŵr: ",
@@ -591,7 +630,7 @@
             "followInstructions": "eich bod yn dilyn y cyfarwyddiadau i symud yn nes, gan gadw eich wyneb yn y ffrâm",
             "steadyPace": "eich bod yn symud yn araf deg"
           },
-          "fallbackHint": "Os ydych chi’n cael trafferth cadarnhau pwy ydych chi fel hyn, gallwch recordio fideo yn lle hynny.",
+          "fallbackHint": "Os ydych chi'n cael trafferth gwirio'ch hunaniaeth fel hyn, gallwch ddefnyddio'r gwiriad hunaniaeth drwy fideo yn lle hynny.",
           "verifyAgain": "Cadarnhau pwy ydych chi eto",
           "recordInstead": "Recordio fideo yn lle hynny"
         },
@@ -673,26 +712,28 @@
       },
       "fallback": {
         "inform": {
-          "title": "Cadarnhau pwy ydych chi",
-          "intro": "Nesaf, mae angen i ni recordio fideo 5 eiliad ohonoch chi ar y ddyfais hon. Nid oes angen i chi siarad yn y fideo. Ni fydd unrhyw beth a ddywedwch yn cael ei recordio. Byddwch yn gallu gwylio'r fideo cyn parhau.",
-          "comparison": "Bydd llun ohonoch wedi ei gymryd o’r fideo yn cael e gadw i’w gymharu â'r llun a dynnodd eich swyddog prawf pan wnaeth eich cofrestru. Dim ond i gadarnhau pwy ydych chi y bydd hwn yn cael ei ddefnyddio.",
-          "permissions": "Bydd angen i chi dderbyn hawliau i recordio ar eich dyfais.",
-          "rulesHeading": "Cyn i chi recordio eich fideo",
-          "rulesIntro": "Cyn recordio eich fideo, gwnewch yn siŵr:",
+          "title": "Eich bod yn cwblhau gwiriad hunaniaeth drwy fideo",
+          "heading": "Cwblhau gwiriad hunaniaeth drwy fideo",
+          "intro": "Mae angen i ni wirio eich hunaniaeth ar y ddyfais hon.  Nid oes angen i chi siarad. Ni fydd unrhyw beth rydych chi'n ei ddweud yn cael ei recordio.",
+          "comparison": "Byddwn yn defnyddio eich camera, ac yn cadw llun ohonoch i'w gymharu â'r llun a gymerodd eich swyddog prawf pan wnaethant eich cofrestru.  Dim ond i wirio eich hunaniaeth y defnyddir hyn.",
+          "permissions": "Bydd angen i chi dderbyn caniatâd i ddefnyddio'r camera ar eich dyfais.",
+          "rulesHeading": "Cyn i chi gwblhau'r gwiriad hunaniaeth drwy fideo",
+          "rulesIntro": "Cyn i chi gwblhau'r gwiriad hunaniaeth drwy fideo, gwnewch yn siŵr:",
           "rules": {
-            "litArea": "eich bod mewn ardal sydd wedi’i goleuo’n dda",
-            "plainBackground": "eich bod o flaen cefndir plaen",
-            "faceInFrame": "bod eich wyneb yn y ffrâm",
-            "noHatSunglasses": "dydych chi ddim yn gwisgo het neu sbectol haul"
+            "litArea": "rydych chi mewn man sydd wedi'i goleuo'n dda",
+            "plainBackground": "rydych chi o flaen cefndir plaen",
+            "faceInFrame": "mae eich wyneb yn y ffrâm",
+            "noHatSunglasses": "nid ydych chi'n gwisgo het na sbectol haul"
           },
-          "inset": "Cofiwch mai cyfarfod diweddaru yw hwn a dylid ei drin yr un fath â chyfarfod wyneb yn wyneb. Dylech wisgo dillad addas.  "
+          "inset": "Cofiwch mai apwyntiad cadw mewn cysylltiad â'ch swyddog prawf yw hwn a dylid ei drin yr un fath â chyfarfod wyneb yn wyneb.  Dylech wisgo dillad priodol."
         },
         "record": {
-          "title": "Recordio eich fideo",
-          "intro": "Nid oes angen i chi wneud unrhyw beth yn ystod y fideo. Ni fydd unrhyw beth a ddywedwch yn cael ei recordio.",
+          "title": "Gwiriad hunaniaeth drwy fideo",
+          "heading": "Gwiriad hunaniaeth drwy fideo",
+          "intro": "Nid oes angen i chi wneud unrhyw beth yn ystod y gwiriad hunaniaeth.  Ni fydd unrhyw beth rydych chi'n ei ddweud yn cael ei recordio.",
           "permissionsHeading": "Mae angen i chi dderbyn hawliau ar eich dyfais",
           "permissionsBody": "Ni allwn ddefnyddio eich camera i recordio fideo. Gwiriwch osodiadau a hawliau eich porwr. Os ydych chi'n cael trafferth defnyddio'r gwasanaeth hwn, cysylltwch â'ch swyddog prawf.",
-          "startButton": "Dechrau recordio"
+          "startButton": "Dechrau'r gwiriad hunaniaeth"
         },
         "partials": {
           "loading": "Gwirio mai chi sydd yno",
@@ -717,17 +758,17 @@
           },
           "nomatch": {
             "heading": "Ni allwn gadarnhau mai chi sydd yno",
-            "intro": "Rydym wedi gwirio eich manylion ac ni allwn gadarnhau mai chi sydd yno. Gallwch roi cynnig arall ar recordio eich fideo neu ei gyflwyno beth bynnag.",
-            "rulesHeading": "Os byddwch chi'n recordio eich fideo eto",
-            "rulesIntro": "Yn eich fideo, gwnewch yn siŵr:",
+            "intro": "Rydym wedi gwirio ac ni allwn gadarnhau mai chi yw hwn, gan nad yw'r llun hwn yn cyfateb i'r llun a gymerodd eich swyddog prawf pan wnaethant eich cofrestru i ddefnyddio'r adnodd cadw mewn cysylltiad ar-lein. Gallwch roi cynnig arall arni neu gyflwyno'ch llun beth bynnag.",
+            "rulesHeading": "Os ydych chi'n gwneud y gwiriad adnabod drwy fideo eto",
+            "rulesIntro": "Gwnewch yn siŵr:",
             "rules": {
-              "litArea": "eich bod mewn ardal sydd wedi’i goleuo’n dda",
-              "plainBackground": "eich bod o flaen cefndir plaen",
-              "faceInFrame": "bod eich wyneb yn y ffrâm",
-              "noHatSunglasses": "dydych chi ddim yn gwisgo het neu sbectol haul"
+              "litArea": "rydych chi mewn man sydd wedi'i goleuo'n dda",
+              "plainBackground": "rydych chi o flaen cefndir plaen",
+              "faceInFrame": "mae eich wyneb yn y ffrâm",
+              "noHatSunglasses": "nid ydych chi'n gwisgo het na sbectol haul"
             },
-            "recordAgain": "Recordio'r fideo eto",
-            "submitAnyway": "Cyflwyno’r fideo beth bynnag"
+            "recordAgain": "Rhowch gynnig arall arni",
+            "submitAnyway": "Cyflwyno beth bynnag"
           },
           "error": {
             "heading": "Ni allwn gadarnhau mai chi sydd yno oherwydd digwyddodd gwall",
@@ -883,10 +924,10 @@
       },
       "access": {
         "heading": "Mynediad at eich gwybodaeth bersonol",
-        "body": "Gallwch gael gwybod a oes gennym ni unrhyw wybodaeth bersonol amdanoch chi drwy siarad â’ch swyddog prawf. Byddant yn gallu rhoi rhywfaint o wybodaeth arferol i chi, nad yw’n dod o dan gais am fynediad at ddata gan y testun",
+        "body": "Gallwch ddarganfod a ydym yn cadw unrhyw wybodaeth bersonol amdanoch chi trwy siarad â'ch swyddog prawf.  Byddant yn gallu rhoi rhywfaint o wybodaeth gyffredinol i chi, nad yw'n disgyn o dan gais mynediad unigolyn.",
         "sar": {
           "heading": "Cais am Fynediad at Ddata gan y Testun (SAR)",
-          "body": "Os hoffech chi gael copi o'r holl wybodaeth sydd gennym amdanoch chi, gall eich swyddog prawf anfon e-bost at y tîm a gofyn am gael ei gweld. Gelwir hyn yn Gais am Fynediad at Ddata gan y Testun ac mae’n golygu y gallwch weld pa wybodaeth sydd gennym amdanoch. Gallwch ofyn i’ch swyddog prawf a bydd yn cyflwyno’r cais ar eich rhan.",
+          "body": "Os hoffech gopi o'r holl wybodaeth sydd gennym amdanoch chi, gall eich swyddog prawf anfon e-bost at y tîm a gofyn i'w gweld.  Gelwir hyn yn Gais Mynediad Unigolyn ac mae'n golygu y gallwch weld pa wybodaeth sydd gennym amdanoch chi.  Gallwch ofyn i'ch swyddog prawf a byddant yn cyflwyno hwn ar eich rhan.",
           "contact": "Gallwch hefyd anfon e-bost i data.access1@justice.gov.uk i ofyn am gopi o'r wybodaeth."
         }
       },
@@ -996,6 +1037,147 @@
         "heading": "",
         "body": "",
         "privacyLink": ""
+      }
+    },
+    "popGuidance": {
+      "heading": "Cysylltwch â'ch swyddog prawf am gymorth",
+      "contents": {
+        "heading": "Cynnwys",
+        "ariaLabel": "Cynnwys y canllawiau"
+      },
+      "pages": {
+        "about": {
+          "title": "Ynglŷn â'r gwasanaeth cadw mewn cysylltiad gyda'ch swyddog prawf",
+          "body1": "Mae cadw mewn cysylltiad gyda'ch swyddog prawf yn ffurflen ar-lein y gallwch ei llenwi i roi gwybod i'ch swyddog prawf sut rydych chi'n teimlo ac os oes angen cymorth arnoch. Byddwch yn ateb ychydig o gwestiynau ac yn cwblhau gwiriad hunaniaeth cyflym i wneud yn siŵr eich bod chi'n llenwi'r atebion.",
+          "body2": "Gall eich swyddog prawf eich cofrestru i ddefnyddio'r gwasanaeth ar-lein hwn os penderfynwch y bydd yn ddefnyddiol i chi. Ar ôl i chi gofrestru, byddwch yn cael dolen pan fydd hi'n amser cadw mewn cysylltiad. Bydd gennych 3 diwrnod o'r dyddiad y byddwch chi'n cael y ddolen i weud hynny.",
+          "body3": "Bydd eich swyddog prawf yn cael yr atebion yn eich apwyntiad cadw mewn cysylltiad, a llun o'ch gwiriad hunaniaeth i'w adolygu. Mae hyn yn eu helpu i wneud yn siŵr eich bod yn iawn ac yn cael eich cefnogi yn y ffordd gywir. Mae hefyd yn rhoi ffordd arall i chi eu diweddaru heb orfod eu gweld yn bersonol."
+        },
+        "beforeSignUp": {
+          "title": "Cyn i'ch swyddog prawf eich cofrestru",
+          "intro": "Cyn i'ch swyddog prawf eich cofrestru i ddefnyddio'r gwasanaeth cadw mewn cysylltiad ar-lein, dylent ddweud wrthych sut mae'r gwasanaeth cadw mewn cysylltiad ar-lein yn gweithio.",
+          "whatYouNeedToKnow": {
+            "heading": "Yr hyn sydd angen i chi ei wybod",
+            "intro": "Mae'n ddefnyddiol i chi ddeall:",
+            "items": {
+              "whatOnlineCheckInsAre": "beth yw'r gwasanaeth cadw mewn cysylltiad ar-lein",
+              "chooseNotToUse": "y gallwch ddewis peidio â defnyddio / cytuno i ddefnyddio'r  gwasanaeth cadw mewn cysylltiad ar-lein",
+              "stopAnytime": "gallwch roi'r gorau i ddefnyddio'r  gwasanaeth cadw mewn cysylltiad ar-lein pryd bynnag y dymunwch",
+              "notBreached": "ni fyddwch yn torri amodau os byddwch chi'n methu apwyntiad cadw mewn cysylltiad neu'n gofyn am roi'r gorau i'w defnyddio"
+            }
+          }
+        },
+        "howWeUseYourInformation": {
+          "title": "Sut rydym yn defnyddio eich gwybodaeth",
+          "body1": "Pan fydd eich swyddog prawf yn eich cofrestru i ddefnyddio'r gwasanaeth cadw mewn cysylltiad ar-lein, byddant yn tynnu llun ohonoch chi.  Bydd hyn yn cael ei ddefnyddio i helpu i wirio eich hunaniaeth bob tro y byddwch chi'n cael apwyntiad cadw mewn cysylltiad. Efallai y byddwn hefyd yn defnyddio'r llun hwn i'w roi ar eich ffeil achos fel bod eich swyddog prawf yn gwybod mai chi ydyw.",
+          "body2": "Byddwn yn defnyddio'r wybodaeth rydych chi'n ei roi i ni yn eich apwyntiadau cadw mewn cysylltiad i ddiweddaru'ch swyddog prawf am sut rydych chi ac os oes angen cymorth arnoch.   Defnyddir y llun a dynnwyd yn ystod eich gwiriad hunaniaeth i gadarnhau mai chi sy'n cwblhau'r apwyntiadau cadw mewn cysylltiad. Mae eich holl wybodaeth yn cael ei storio'n ddiogel yn ein system.",
+          "privacyPreface": "Gallwch",
+          "privacyLink": "wirio ein polisi preifatrwydd i ddysgu mwy am sut rydym yn defnyddio'ch data (yn agor mewn tab newydd).",
+          "sarHeading": "Ceisiadau Mynediad Unigolion (SAR)",
+          "sarBody1": "Os hoffech gopi o'r wybodaeth sydd gennym amdanoch chi, gall eich swyddog prawf e-bostio'r tîm a gofyn i'w weld.  Gelwir hyn yn gais mynediad unigolyn.  Gallwch ofyn i'ch swyddog prawf a byddant yn cyflwyno hwn ar eich rhan.",
+          "sarBody2": "Gallwch hefyd anfon e-bost at y tîm yn:",
+          "sarEmail": "data.access1@justice.gov.uk (yn agor mewn ap e-bost)",
+          "sarBody3": "i ofyn am gopi o'r wybodaeth."
+        },
+        "signingUp": {
+          "title": "Cofrestru i ddefnyddio apwyntiadau cadw mewn cysylltiad ar-lein ",
+          "intro": "Os byddwch chi'n dewis defnyddio'r gwasanaeth cadw mewn cysylltiad ar-lein, byddwch yn cael eich cofrestru gan eich swyddog prawf.  Efallai y byddant yn gwneud hyn yn eich apwyntiad wyneb yn wyneb.  I gofrestru, bydd angen iddynt nodi:",
+          "items": {
+            "nameAndDateOfBirth": "eich enw a’ch dyddiad geni",
+            "contactDetails": "eich rhif ffôn neu gyfeiriad e-bost",
+            "photograph": "llun o'ch wyneb",
+            "startDate": "y dyddiad y byddwch chi'n dechrau defnyddio apwyntiadau cadw mewn cysylltiad ar-lein",
+            "frequency": "pa mor aml y byddwch chi'n defnyddio apwyntiadau cadw mewn cysylltiad ar-lein"
+          },
+          "confirmation": "Ar ôl i chi gofrestru, byddwch yn cael neges destun neu e-bost yn cadarnhau, beth bynnag y dewiswch.  Bydd hyn yn dweud wrthych pryd y byddwch chi'n cael dolen i gwblhau eich apwyntiad cadw mewn cysylltiad cyntaf ar-lein.",
+          "photoHeading": "Sut rydym yn defnyddio eich llun",
+          "photoBody1": "Rydyn ni'n tynnu llun ohonoch chi wrth gofrestru i gyd-fynd â gwiriad hunaniaeth yn ystod eich apwyntiad cadw mewn cysylltiad. Mae hyn er mwyn sicrhau eich bod chi'n cwblhau'r apwyntiad, yn union fel mae rhai apiau bancio yn gofyn am lun neu fideo i wirio mai chi yw'r unigolyn iawn.  Efallai y bydd eich swyddog prawf yn cymryd y llun hwn wrth gofrestru neu ofyn i chi ei gymryd a'i anfon atynt.",
+          "photoBody2": "Efallai y byddwn hefyd yn defnyddio'r llun hwn ar eich ffeil achos fel bod eich swyddog prawf yn gwybod mai chi ydyw."
+        },
+        "usingOnlineCheckIns": {
+          "title": "Defnyddio'r gwasanaeth cadw mewn cysylltiad ar-lein ",
+          "gettingLinkHeading": "Cael y ddolen i'ch apwyntiad cadw mewn cysylltiad ar-lein",
+          "gettingLinkBody1": "Pan fydd eich swyddog prawf yn eich cofrestru i ddefnyddio'r gwasanaeth cadw mewn cysylltiad ar-lein, byddant yn gosod dyddiad ar gyfer eich apwyntiad cadw mewn cysylltiad cyntaf ac yn penderfynu pa mor aml y byddwch chi'n ei ddefnyddio ar-lein.  Efallai y byddant yn penderfynu y dylech gadw mewn cysylltiad yn rheolaidd, fel bob 2 neu 4 wythnos, neu dim ond gwneud hynny pan allai fod o fudd i chi.",
+          "gettingLinkBody2": "Ar y dyddiad rydych chi i fod i gadw mewn cysylltiad, byddwch yn cael neges naill ai trwy neges destun neu e-bost, pa un bynnag y dewiswch.  Bydd hwn yn cynnwys dolen i apwyntiad cadw mewn cysylltiad, a bydd gennych 3 diwrnod i'w gwblhau.  Bob tro y byddwch i fod i gadw mewn cysylltiad, byddwch yn cael dolen newydd.",
+          "whatYoullBeAskedHeading": "Beth allant ofyn imi ei wneud?",
+          "whatYoullBeAskedIntro": "Yn ystod eich apwyntiad cadw mewn cysylltiad, gofynnir i chi am y canlynol:",
+          "whatYoullBeAskedItems": {
+            "nameAndDateOfBirth": "eich enw a’ch dyddiad geni",
+            "questions": "hyd at 5 cwestiwn am sut ydych chi ac os oes angen cymorth arnoch gydag unrhyw beth",
+            "identity": "gwirio eich hunaniaeth"
+          },
+          "appointmentAdvice": "Dylech drin eich apwyntiad cadw mewn cysylltiad ar-lein fel unrhyw apwyntiad prawf arall a gwneud yn siŵr eich bod wedi gwisgo'n briodol.",
+          "outsideUk": "Ni fyddwch yn gallu cymryd rhan mewn apwyntiad cadw mewn cysylltiad os ydych y tu allan i'r DU. ",
+          "identityHeading": "Sut rydyn ni'n gwirio eich hunaniaeth",
+          "identityBody1": "Bydd llun ohonoch chi'n gwirio eich hunaniaeth yn cael ei gymharu â'r llun ohonoch chi a dynnwyd pan wnaethoch chi gofrestru.  Mae hyn i gadarnhau eich bod chi'n cwblhau'r broses cadw mewn cysylltiad. Gofynnir i chi hefyd symud eich wyneb fel y gallwn ddweud bod yr unigolyn yn y ffrâm yn berson go iawn.",
+          "identityBody2": "Bydd angen i chi dderbyn caniatâd i gael mynediad i'ch camera ar eich dyfais. ",
+          "cannotConfirmHeading": "Os na allwn gadarnhau eich hunaniaeth",
+          "cannotConfirmBody1": "Os ydych chi'n methu'r gwiriad hunaniaeth, rhowch gynnig arall arni.  Mae yna hefyd ffordd wahanol o wirio eich hunaniaeth y byddwch chi'n cael yr opsiwn i roi cynnig arni os na fydd hwn yn dal i weithio.",
+          "cannotConfirmBody2": "Os na allwn gadarnhau eich hunaniaeth o hyd, gallwch ddewis parhau a chyflwyno'ch gwiriad beth bynnag.  Gall gwiriad hunaniaeth sydd wedi methu gael ei achosi gan lawer o bethau, megis os:",
+          "cannotConfirmItems": {
+            "appearance": "ydych chi wedi newid sut rydych chi'n edrych",
+            "lighting": "nad ydych mewn man wedi'i oleuo'n dda",
+            "movement": "nid ydych wedi symud yn ddigon cyflym o flaen y camera"
+          },
+          "cannotConfirmBody3": "Bydd eich swyddog prawf yn cymharu eich gwiriad hunaniaeth â'ch llun pan fyddant yn adolygu eich apwyntiad cadw mewn cysylltiad. Os oes ganddynt unrhyw gwestiynau, byddant yn cysylltu â chi.   "
+        },
+        "questionsWeAsk": {
+          "title": "Cwestiynau rydyn ni'n eu gofyn yn eich apwyntiadau cadw mewn cysylltiad ar-lein",
+          "intro": "Yn ystod eich apwyntiadau cadw mewn cysylltiad ar-lein, gofynnir rhai cwestiynau i chi.  Mae yna 2 gwestiwn y gofynnir i bawb ym mhob apwyntiad cadw mewn cysylltiad:",
+          "standardQuestions": {
+            "feeling": "Sut ydych chi wedi bod yn teimlo ers i ni siarad ddiwethaf?",
+            "support": "A oes unrhyw beth yr ydych angen cymorth efo neu eisiau rhoi gwybod i ni amdano?"
+          },
+          "body1": "Gall eich swyddog prawf ychwanegu hyd at 3 cwestiwn ychwanegol i'w gofyn i chi.  Bydd y cwestiynau hyn yn ymwneud â chi, eich bywyd ac unrhyw beth rydych chi wedi bod yn siarad â'ch swyddog prawf amdano.",
+          "body2": "Mae hyn yn golygu y byddant yn gallu eich helpu gyda phethau sy'n fwy personol i chi, a gofyn am bethau sy'n benodol i chi a'ch anghenion."
+        },
+        "confirmingCheckedIn": {
+          "title": "Cadarnhau eich bod wedi cadw mewn cysylltiad a beth sy'n digwydd nesaf",
+          "body1": "Ar ôl i chi gyflwyno'ch cais i gadw mewn cysylltiad, byddwch yn cael neges destun neu e-bost yn cadarnhau.  Bydd eich swyddog prawf yn ei adolygu ac yn cysylltu os oes angen.",
+          "supportHeading": "Os ydych wedi gofyn am gymorth",
+          "supportBody": "Os ydych wedi gofyn am gymorth gyda rhywbeth yn eich apwyntiad cadw mewn cysylltiad, efallai y bydd eich swyddog prawf yn cysylltu â chi i weld beth y gallant ei wneud i helpu."
+        },
+        "struggling": {
+          "title": "Beth i'w wneud os ydych chi'n cael trafferth neu os bydd rhywbeth yn mynd o'i le",
+          "intro": "Cysylltwch â'ch swyddog prawf neu siaradwch â nhw yn eich apwyntiad wyneb yn wyneb os oes gennych unrhyw broblemau gyda'r apwyntiadau cadw mewn cysylltiad ar-lein. Gallai hyn gynnwys:",
+          "issues": {
+            "system": "nid yw'r system yn gweithio",
+            "difficult": "rydych chi'n ei chael hi'n anodd ei ddefnyddio",
+            "contactDetails": "rydych wedi newid eich manylion cyswllt",
+            "phoneOrLink": "rydych chi wedi colli eich ffôn neu wedi cael problem wrth gyrchu'r ddolen",
+            "forgot": "rydych chi'n anghofio cadw mewn cysylltiad",
+            "faceToFace": "rydych chi eisiau mynd yn ôl i apwyntiadau wyneb yn wyneb yn unig"
+          },
+          "noBreach": "Ni fydd unrhyw broblemau sydd gennych gyda chadw mewn cysylltiad ar-lein yn arwain at dorri eich amodau. ",
+          "technologyHeading": "Os ydych chi'n cael trafferth defnyddio technoleg",
+          "technologyBody1": "Os oes angen help arnoch gan ddefnyddio'r gwasanaeth cadw mewn cysylltiad ar-lein, gallwch fynd i'r dderbynfa yn eich swyddfa prawf a gofyn am siarad â chynrychiolydd Ymgysylltu â Phobl ar Brawf (EPOP).  Mae’n bosibl y byddant yn gallu eich helpu i ddefnyddio'r dechnoleg.",
+          "technologyBody2": "Gallwch hefyd ofyn i'ch swyddog prawf a oes ffyrdd eraill y gallwch gael help gyda defnyddio technoleg. ",
+          "missedCheckInHeading": "Os ydych chi'n methu apwyntiad cadw mewn cysylltiad",
+          "missedCheckInBody1": "Os ydych chi'n methu apwyntiad cadw mewn cysylltiad am unrhyw reswm, efallai y bydd eich swyddog prawf yn atal eich apwyntiad cadw mewn cysylltiad a chysylltu â chi i ddarganfod pam nad ydych wedi gallu ei gwblhau.  ",
+          "missedCheckInBody2": "Os ydych chi'n cael trafferth defnyddio'r gwasanaeth cadw mewn cysylltiad ar-lein, dylech roi gwybod i'ch swyddog prawf cyn gynted â phosibl fel y gallant atal yr apwyntiadau. ",
+          "changesHeading": "Beth sy'n digwydd os bydd rhywbeth yn newid yn y system cadw mewn cysylltiad ar-lein",
+          "changesBody1": "Rydym yn gofyn am adborth gan bobl ar brawf a swyddogion prawf am sut mae'r gwasanaeth cadw mewn cysylltiad ar-lein yn gweithio iddyn nhw.  Rydym yn defnyddio hyn i wella'r gwasanaeth.  Mae hyn yn golygu weithiau rydyn ni'n newid rhannau o'r gwasanaeth cadw mewn cysylltiad ar-lein i'w gwneud yn well i bobl sy'n eu defnyddio.",
+          "changesBody2": "Os bydd rhywbeth yn newid yn y gwasanaeth cadw mewn cysylltiad ar-lein ac mae'n golygu eich bod yn cael trafferth defnyddio'r system, siaradwch â'ch swyddog prawf.  Gallant esbonio'r newid ac efallai y byddant yn gallu helpu os ydych chi'n cael trafferth. "
+        },
+        "givingFeedback": {
+          "title": "Rhoi adborth am y gwasanaeth cadw mewn cysylltiad ar-lein",
+          "surveyHeading": "Llenwi'r arolwg adborth",
+          "surveyPreface": "Mae gennym ni",
+          "surveyLink": "ffurflen adborth ar gyfer pobl sy'n defnyddio'r gwasanaeth cadw mewn cysylltiad ar-lein (yn agor mewn tab newydd)",
+          "surveyExplanation": "Mae hyn i ddeall eich profiad o ddefnyddio'r gwasanaeth cadw mewn cysylltiad ar-lein.   ",
+          "availabilityIntro": "Byddwch yn gallu llenwi hwn:",
+          "availabilityItems": {
+            "duringCheckIn": "wrth gwblhau eich apwyntiad cadw mewn cysylltiad",
+            "link": "defnyddio dolen yn y neges destun neu'r e-bost rydych chi'n ei gael pan fyddwch chi'm ymgymryd ag apwyntiad cadw mewn cysylltiad"
+          },
+          "faceToFace": "Gallwch hefyd lenwi'r ffurflen adborth hon gyda'ch swyddog prawf mewn apwyntiadau wyneb yn wyneb.  ",
+          "stopHeading": "Os byddwch chi'n rhoi'r gorau i ddefnyddio'r gwasanaeth cadw mewn cysylltiad ar-lein ",
+          "stopBody": "Os byddwch chi'n rhoi'r gorau i ddefnyddio'r gwasanaeth cadw mewn cysylltiad ar-lein, byddwch yn cael dolen i gwblhau arolwg yn y neges destun neu'r e-bost a gewch pan fydd apwyntiadau cadw mewn cysylltiad yn cael eu hatal.  Mae hyn yn ein helpu i wella'r gwasanaeth cadw mewn cysylltiad ar-lein.",
+          "otherWaysHeading": "Ffyrdd eraill y gallwn ofyn i chi am adborth",
+          "otherWaysBody1": "Efallai y bydd ffyrdd eraill y byddwn yn gofyn i chi roi adborth am y gwasanaeth cadw mewn cysylltiad ar-lein neu wasanaethau eraill i bobl ar brawf.  Er enghraifft, efallai y bydd aelod o staff yn cysylltu â chi i siarad am eich profiad.  Bydd hwn yn rhywun sy'n gyfrifol am gasglu adborth i'n helpu i wella systemau prawf ar-lein.  Mae cymryd rhan mewn ymchwil bob amser yn ddewisol a gallwch benderfynu a ydych chi am gymryd rhan neu beidio.",
+          "otherWaysBody2": "Ni fydd rhoi adborth am y gwasanaeth cadw mewn cysylltiad ar-lein a chymryd rhan mewn ymchwil yn effeithio ar eich cyfnod ar brawf. ",
+          "whatWeDoHeading": "Beth rydym yn ei wneud gyda’ch adborth",
+          "whatWeDoBody": "Os nad yw rhywbeth o fewn y gwasanaeth cadw mewn cysylltiad ar-lein yn gweithio neu os na fydd yn gweithio, bydd eich adborth yn ein galluogi i ddatrys y materion hyn cyn gynted â phosibl.  Bydd eich adborth hefyd yn ein helpu i wella'r dyluniad a'r ffordd y mae'n gweithio."
+        }
       }
     },
     "practitionerGuidance": {
@@ -1268,11 +1450,12 @@
       "body": ""
     },
     "outsideUk": {
-      "title": "Nid yw'r gwasanaeth hwn ar gael",
-      "body": "Dim ond o fewn y Deyrnas Unedig y mae'r gwasanaeth hwn ar gael."
+      "title": "Mae'n ddrwg gennym, nid yw'r gwasanaeth ar gael y tu allan i'r DU",
+      "body": "Ni allwch ddefnyddio'r gwasanaeth hwn os ydych chi y tu allan i'r DU ar hyn o bryd. Cysylltwch â'ch swyddog prawf am gymorth."
     },
     "storyboard": {
       "title": "",
+      "pageTitle": "Cysylltwch â'ch swyddog prawf",
       "heading": "",
       "intro": "",
       "step1": {
@@ -1320,7 +1503,7 @@
     },
     "feedback": {
       "provide": {
-        "heading": "Rhoi adborth am gyfarfodydd diweddaru ar-lein",
+        "heading": "Rhowch adborth am wiriadau ar-lein",
         "optional": "Gallwch ateb y cwestiynau hyn os ydych chi eisiau rhoi adborth ar ddefnyddio cyfarfodydd diweddaru ar-lein i'n helpu ni i'w gwella. Mae hyn yn gwbl ddewisol.",
         "anonymous": "Mae eich adborth yn ddienw.",
         "howEasy": {
@@ -1333,14 +1516,14 @@
           "error": ""
         },
         "helpsFeelSupported": {
-          "legend": "",
-          "yes": "",
-          "no": ""
+          "legend": "A yw apwyntiadau cadw mewn cysylltiad yn eich helpu i deimlo eich bod yn cael eich cefnogi gan y gwasanaeth prawf? (dewisol)",
+          "yes": "Ydy",
+          "no": "Nac ydy"
         },
         "lessContactNeeded": {
-          "legend": "",
-          "yes": "",
-          "no": ""
+          "legend": "A yw defnyddio apwyntiadau cadw mewn cysylltiad ar-lein yn golygu bod angen i chi gysylltu â'ch swyddog prawf llai? (dewisol)",
+          "yes": "Ydy",
+          "no": "Nac ydy"
         },
         "improvements": {
           "legend": "Pa rannau o'r cyfarfodydd diweddaru ar-lein y gallem eu gwella? (dewisol)"
@@ -1348,7 +1531,7 @@
         "submit": "Cyflwyno adborth"
       },
       "thankyou": {
-        "heading": "",
+        "heading": "Diolch am eich adborth",
         "body": ""
       }
     },

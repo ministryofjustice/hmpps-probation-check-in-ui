@@ -20,10 +20,10 @@
 
 {% block content %}
   <input type="hidden" name="_csrf" value="{{ csrfToken }}" />
-  <div id="fallbackRecordingScreen">
+  <div id="fallbackRecordingScreen" data-page-title="{{ pageTitle }} - {{ t('common.pageTitle.serviceName') }}">
     <div class="govuk-grid-row">
       <div class="govuk-grid-column-two-thirds">
-        <h1 class="govuk-heading-l">{{ pageTitle }}</h1>
+        <h1 class="govuk-heading-l">{{ t('submission.liveness.fallback.record.heading') }}</h1>
         <p class="govuk-body">{{ t('submission.liveness.fallback.record.intro') }}</p>
         <div class="videoRecorder__container" id="fallbackVideoContainer">
           <div class="videoRecorder__videoWrap">

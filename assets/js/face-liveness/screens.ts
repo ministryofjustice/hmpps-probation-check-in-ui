@@ -56,5 +56,6 @@ export function showLoading(): void {
   if (loading) {
     loading.hidden = false
     loading.ariaHidden = 'false'
+    if (loading.dataset.pageTitle) document.title = loading.dataset.pageTitle
   }
 }

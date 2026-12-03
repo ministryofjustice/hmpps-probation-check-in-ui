@@ -17,7 +17,7 @@
   {% if validationErrors %}
     {% set pageTitlePrefix = t('common.pageTitle.errorPrefix') %}
   {% endif %}
-  {% set applicationName = t('common.serviceName') %}
+  {% set applicationName = t('common.pageTitle.serviceName') %}
   {{ pageTitlePrefix + pageTitle + ' - ' + applicationName if pageTitle else pageTitlePrefix + applicationName }}
 {% endblock %}
 
@@ -25,7 +25,7 @@
   {{ govukHeader({
     homepageUrl: "/"
   }) }}
-  <section aria-label="Service information" class="govuk-service-navigation" data-module="govuk-service-navigation" data-govuk-service-navigation-init="">
+  <section aria-label="{{ t('common.serviceInformation') }}" class="govuk-service-navigation" data-module="govuk-service-navigation" data-govuk-service-navigation-init="">
     <div class="govuk-width-container">
       <div class="govuk-service-navigation__container hmpps-language-toggle__container">
         <span class="govuk-service-navigation__service-name">
@@ -36,7 +36,7 @@
     </div>
   </section>
 
-  <section aria-label="Feedback banner"{% if hideFeedbackOnPrint %} class="govuk-!-display-none-print"{% endif %}>
+  <section aria-label="{{ t('common.feedbackBanner') }}"{% if hideFeedbackOnPrint %} class="govuk-!-display-none-print"{% endif %}>
     {{
       govukPhaseBanner({
       tag: {
