@@ -1,9 +1,11 @@
 import express from 'express'
+import cookieParser from 'cookie-parser'
 import request from 'supertest'
 import setUpLocalisation from '../middleware/setUpLocalisation'
 import nunjucksSetup from './nunjucksSetup'
 
 const app = express()
+app.use(cookieParser())
 app.use(setUpLocalisation())
 nunjucksSetup(app)
 app.get('/outcome/:type', (req, res) => {
