@@ -73,4 +73,13 @@ describe('existing page titles and ARIA labels', () => {
     const record = await request(app).get('/screen/record').set('Cookie', 'lang=cy').expect(200)
     expect(decode(record.text)).toContain(`data-page-title="Gwirio mai chi yw hwn - Cysylltwch â'ch swyddog prawf"`)
   })
+
+  it.each([
+    ['en', 'We cannot confirm this is you because an error occurred - Check in with your probation officer'],
+    ['cy', "Ni allwn gadarnhau mai chi sydd yno oherwydd digwyddodd gwall - Cysylltwch â'ch swyddog prawf"],
+  ])('supplies the %s title on the fallback error screen', async (language, pageTitle) => {
+    const res = await request(app).get('/screen/video').set('Cookie', `lang=${language}`).expect(200)
+    const errorScreen = decode(res.text).match(/<div[^>]*id="fallbackErrorScreen"[^>]*>/)
+    expect(errorScreen?.[0]).toContain(`data-page-title="${pageTitle}"`)
+  })
 })
