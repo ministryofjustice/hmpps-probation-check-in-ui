@@ -1373,6 +1373,10 @@
         },
         "noRecord": "Nid ydym yn defnyddio eich enw, cyfeirnod eich achos, nac unrhyw wybodaeth o’ch cofnod prawf i ateb cwestiynau."
       },
+      "howWeUse": {
+        "heading": "Sut rydym yn defnyddio eich sgyrsiau",
+        "body": "Rydym yn defnyddio'r sgwrs rhwng y cynorthwyydd AI a chi i weld ble a sut y gallem wella gwasanaethau prawf a'r cynhyrchion digidol rydym yn eu cynnig i chi. Bydd eich sgwrs yn ddienw."
+      },
       "whoResponsible": {
         "heading": "Pwy sy’n gyfrifol am eich gwybodaeth?",
         "body": "Y Weinyddiaeth Gyfiawnder (MoJ) yw’r rheolydd data."
